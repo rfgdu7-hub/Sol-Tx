@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transaction Details | Solscan</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f0f17;
+      color: #e0e0ff;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #141425;
+      border-radius: 12px;
+      border: 1px solid #2a2a4a;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #a855f7;
+    }
+    .status {
+      background: #10b981;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 20px;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .label {
+      color: #a0a0c0;
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+    .value {
+      font-size: 16px;
+      word-break: break-all;
+      background: #1a1a2e;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #2a2a4a;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .success-icon {
+      font-size: 80px;
+      color: #10b981;
+      text-align: center;
+      margin: 20px 0;
+    }
+    footer {
+      text-align: center;
+      color: #606080;
+      font-size: 13px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo">Solscan</div>
+      <div class="status">Success</div>
+    </header>
+
+    <h1>Transaction Details</h1>
+
+    <div class="success-icon">✓</div>
+
+    <div class="section">
+      <div class="label">Signature</div>
+      <div class="value">5UDry1YScxWRtcjCHxnyGcRxS2DxHxhFnmnHYMr77TVrJWieHZmCy25pvpMfH39xLBQbnjMsXqDJZKfaptQWv7VS</div>
+    </div>
+
+    <div class="grid">
+      <div class="section">
+        <div class="label">Status</div>
+        <div class="value" style="color:#10b981; font-weight:bold;">Success</div>
+      </div>
+      <div class="section">
+        <div class="label">Timestamp</div>
+        <div class="value">March 16, 2026 at 16:45:12 UTC</div>
+      </div>
+      <div class="section">
+        <div class="label">Block</div>
+        <div class="value">312456789</div>
+      </div>
+      <div class="section">
+        <div class="label">Fee</div>
+        <div class="value">0.05 SOL</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="label">From / Signer</div>
+      <div class="value"> Ax9gjyxFZnDSckay3X7F9gc5vnznEq78zb9MYyRGP8RZ</div>
+    </div>
+
+    <div class="section">
+      <div class="label">To / Recipient</div>
+      <div class="value">EWT7oCP6pavfFLhaPrq4B5zUdMcJaRCK112tCahYbuiB</div>
+    </div>
+
+    <div class="section">
+      <div class="label">Amount</div>
+      <div class="value" style="font-size:20px; color:#a855f7; font-weight:bold;">2.00 SOL</div>
+    </div>
+
+    <div class="section">
+      <div class="label">Program</div>
+      <div class="value">System Program (Transfer)</div>
+    </div>
+
+    <footer>
+ 
+    </footer>
+  </div>
+
+</body>
+</html>
